@@ -69,7 +69,7 @@
                 "num_of_hearts": 300,
                 "isChecked": 1
             },
-            ...
+           }
 ```
 
 
