@@ -16,7 +16,7 @@
 + `/user/signin`
 
 🚓 마이페이지 조회
- + `/user/:id`
+ + `/user/mypage`
 
 🚑 각 음악 좋아요(하트) 업데이트
 + `/hearts/:music_idx/:isChecked`
