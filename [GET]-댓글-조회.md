@@ -15,6 +15,12 @@
 }
 ```
 
+## Request Query
+
+| key  | 설명    | 타입   | 비고     |
+| ---- | ------- | ------ | -------- |
+|:music_idx | 음악 id값 | INT | NOT NULL |
+
 #### ㅤ
 ## Response
 
