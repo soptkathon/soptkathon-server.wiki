@@ -23,7 +23,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "마이페이지 조회 성공",
+    "message": "댓글 조회 성공",
     "data": {
         "data": [
             {
