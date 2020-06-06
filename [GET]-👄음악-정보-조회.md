@@ -20,6 +20,7 @@
 
 ### < Success >
 ```json
+{
 "status": 200,
     "success": true,
     "message": "뮤직리스트 조회 성공",
@@ -69,7 +70,10 @@
                 "num_of_hearts": 300,
                 "isChecked": 1
             },
-           }
+           ]
+}
+}
+
 ```
 
 
