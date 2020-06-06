@@ -61,3 +61,13 @@
 }
 ```
 
+- 업데이트 에러 
+
+```json
+{
+    "status": 500,
+    "success": false,
+    "message": "댓글 조회 실패"
+}
+```
+
