@@ -6,11 +6,8 @@
 
 ### 
 
-+ 좋아요를 누르지 않은 상태로 하트 버튼을 클릭하는 경우라면 
-+ :isChecked 값을 0으로 넣어주세요 (하트 개수 증가와 함께 isChecked값을 1으로 바꿔줍니다)
-
-+ 좋아요가 눌러진 상태로 하트 버튼을 클릭하는 경우라면 
-+ :isChecked 값을 1으로 넣어주세요 (하트 개수 감소와 함께 isChecked값을 0으로 바꿔줍니다)
++ 좋아요를 누르지 않은 상태로 하트 버튼을 클릭하는 경우라면 :isChecked는 0
++ 좋아요가 눌러진 상태로 하트 버튼을 클릭하는 경우라면 :isChecked는 1
 
 
 ## Request Header
@@ -27,8 +24,8 @@
 
 | key  | 설명    | 타입   | 비고     |
 | ---- | ------- | ------ | -------- |
-|:company_idx | 각 회사의 id값 | INT | NOT NULL |
-|:company_hearts| 각 회사의 좋아요 수 | INT | NOT NULL|
+|:music_idx | 음악 id값 | INT | NOT NULL |
+|:isChecked| 좋아요 눌러진 상태 유무 | INT | |
 
 
 
@@ -42,18 +39,20 @@
 {
     "status": 200,
     "success": true,
-    "message": "회사 좋아요 개수 업데이트 성공",
+    "message": "음악 좋아요 업데이트 성공",
     "data": [
         {
-            "company_name": "카카오",
-            "company_hearts": 2
+            "title": "서울의 겨울비 내리는 저녁 산책과 빗소리",
+            "num_of_hearts": 16,
+            "isChecked": 1
         }
     ]
 }
 ```
 
-+ company_name: 회사 이름
-+ company_hearts:좋아요 개수 
++ title: 음악 콘텐츠 타이틀 
++ num_of_hearts: 해당 음악 좋아요 개수 
++ isChecked: 좋아요가 눌러진 상태 유무 (1이면 좋아요 누른상태/ 0이면 좋아요 누르지 않은 상태)
 
 #### ㅤ
 
@@ -76,7 +75,7 @@
 {
     "status": 500,
     "success": false,
-    "message": "회사 좋아요 개수 업데이트 실패"
+    "message": "음악 좋아요 개수 업데이트 실패"
 }
 ```
 
