@@ -10,7 +10,7 @@
 ### 음악
 
 🚗 음악 정보조회
-+ `/music/list/:userIdx`
++ `/music/list/:id`
 
 로그인
 + `/user/signin`
